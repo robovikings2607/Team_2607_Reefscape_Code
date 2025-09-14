@@ -1,0 +1,87 @@
+{
+  "version": "2025.0",
+  "command": {
+    "type": "sequential",
+    "data": {
+      "commands": [
+        {
+          "type": "path",
+          "data": {
+            "pathName": "StartToReefFour"
+          }
+        },
+        {
+          "type": "named",
+          "data": {
+            "name": "ScorePiece"
+          }
+        },
+        {
+          "type": "deadline",
+          "data": {
+            "commands": [
+              {
+                "type": "named",
+                "data": {
+                  "name": "FullyIntakePiece"
+                }
+              },
+              {
+                "type": "path",
+                "data": {
+                  "pathName": "ReefFourToStation"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "type": "path",
+          "data": {
+            "pathName": "StationToReefEight"
+          }
+        },
+        {
+          "type": "named",
+          "data": {
+            "name": "ScorePiece"
+          }
+        },
+        {
+          "type": "deadline",
+          "data": {
+            "commands": [
+              {
+                "type": "named",
+                "data": {
+                  "name": "FullyIntakePiece"
+                }
+              },
+              {
+                "type": "path",
+                "data": {
+                  "pathName": "Reef8ToStation"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "type": "named",
+          "data": {
+            "name": "ScorePiece"
+          }
+        },
+        {
+          "type": "path",
+          "data": {
+            "pathName": "StationToReef7"
+          }
+        }
+      ]
+    }
+  },
+  "resetOdom": true,
+  "folder": null,
+  "choreoAuto": false
+}
